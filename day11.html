@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>hw-json</title>
+</head>
+<body>
+  <script type="text/javascript">
+    let jsonString='{"name":"Megha","feedback":"Thank you for everything"}';
+    try{
+      let feedbackO=JSON.parse(jsonString);
+      const checkFeedback=(feedback) =>{
+        if(feedback.toLowerCase().includes("thank")){
+          console.log("Positive feedback recieved");
+        }
+        else{
+          console.log('Feedback Noted');
+        }
+      }
+      checkFeedback(jsonString);
+    }
+      catch(err){
+        console.log("Invalid JSON provided ",err.message);
+      }
+    
+  </script>
+
+</body>
+</html>
